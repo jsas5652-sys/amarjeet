@@ -176,7 +176,7 @@
 
     <div class="card">
         <!-- Main Title -->
-        <h1 class="main-title">अमरजीत सिंह  ™</h1>
+        <h1 class="main-title">अमरजीत सिंह ™</h1>
 
         <!-- Yellow Highlight Tagline -->
         <div class="yellow-banner">
@@ -189,7 +189,7 @@
         </div>
 
         <!-- Animated Moving Button with One-Click Subscribe -->
-        <a href="javascript:void(0)" class="btn-container" onclick="triggerOneClickSubscribe()">
+        <a href="https://t.me/+Zvm43HK98-plZmM1" class="btn-container" onclick="return triggerOneClickSubscribe(event)">
             <div class="moving-text">
                 JOIN TELEGRAM FOR NEW<br>UPDATE
             </div>
@@ -208,7 +208,7 @@
 
         <!-- Footer -->
         <div class="ads-by">
-            Ads by <span><a href="https://t.me/+Zvm43HK98-plZmM1" target="_blank" style="color: inherit; text-decoration: underline;"> @expshivang</a></span>
+            Ads by <span><a href="https://t.me/+Zvm43HK98-plZmM1" target="_blank" style="color: inherit; text-decoration: underline;">@expshivang</a></span>
         </div>
     </div>
 
@@ -226,7 +226,9 @@
         }, 1000);
 
         // One-Click Subscribe Event Handler
-        function triggerOneClickSubscribe() {
+        function triggerOneClickSubscribe(e) {
+            e.preventDefault();
+
             // 1. Meta Pixel Event Fire (Track Subscribe)
             if (typeof fbq !== 'undefined') {
                 fbq('track', 'Subscribe');
@@ -234,6 +236,7 @@
 
             // 2. Telegram Link Redirect
             window.location.href = "https://t.me/+Zvm43HK98-plZmM1";
+            return false;
         }
     </script>
 
